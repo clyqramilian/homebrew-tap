@@ -1,9 +1,9 @@
 class Shiftcode < Formula
   desc "OpenCode with a lean agent, for any inference runtime"
   homepage "https://github.com/clyqramilian/shiftcode"
-  url "https://github.com/clyqramilian/shiftcode/releases/download/shiftcode-v0.4.0/shiftcode-0.4.0-darwin-arm64.tar.gz"
-  version "0.4.0"
-  sha256 "038b4364d7b3f94a95139743d87e5ffcf976f8a74c0478cce39bcf54c8027b55"
+  url "https://github.com/clyqramilian/shiftcode/releases/download/shiftcode-v0.4.0.1/shiftcode-0.4.0.1-darwin-arm64.tar.gz"
+  version "0.4.0.1"
+  sha256 "3b1b1076bcbc1626e4da4e92e7fd082b76372013fda7814f590c0ba440edc91d"
   license "MIT"
 
   depends_on arch: :arm64
